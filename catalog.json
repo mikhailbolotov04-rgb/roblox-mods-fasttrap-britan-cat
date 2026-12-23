@@ -1,6 +1,60 @@
 {
   "mods": [
     {
+      "name": "Ren & Stimpy's All-new Corestrap Font Mod",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1945236",
+      "by": "XenoliteTheGSC"
+    },
+    {
+      "name": "Yuri ddlc skyboxes",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1944618",
+      "by": "Rayd0n0"
+    },
+    {
+      "name": "2022 Late September early 2024 texture pack",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1942718",
+      "by": "Zion Kim Hyun Woo"
+    },
+    {
+      "name": "Stare over Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1929233",
+      "by": "MLTRGB"
+    },
+    {
+      "name": "[Regretevator + Meleeniacs] Original Audios",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/1924640",
+      "by": "PopcornTurkey06"
+    },
+    {
+      "name": "Texture pack 2013-14 (Buggy)",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1883232",
+      "by": "TheGhostRider22"
+    },
+    {
+      "name": "way too obvious studs",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1872822",
+      "by": "ShoeCat"
+    },
+    {
+      "name": "fishy sounds",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/1658645",
+      "by": "fishwithlegs217"
+    },
+    {
+      "name": "(Unseen Liminality) Spamton Over Bob (With SFX!)",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/1831161",
+      "by": "bloz_"
+    },
+    {
       "name": "scared noob face over classic face",
       "type": "font",
       "url": "https://gamebanana.com/dl/1824045",
@@ -47,6 +101,1098 @@
       "type": "sound",
       "url": "https://gamebanana.com/dl/1761018",
       "by": "AduriteFur"
+    },
+    {
+      "name": "BFDI face over classic face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1722668",
+      "by": "Ultrahadawaffleyeah"
+    },
+    {
+      "name": "Half-Life 1 Player Sounds for Roblox",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/1681759",
+      "by": "crimmy man"
+    },
+    {
+      "name": "L4D1 Trade Gothic IT Regular + Bold Fonts",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1646865",
+      "by": "XenoliteTheGSC"
+    },
+    {
+      "name": "DefaultGuy's 2013 ROBLOX Stud pack",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1648612",
+      "by": "(: Default Guy :)"
+    },
+    {
+      "name": "Retro Face Recreation",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1599639",
+      "by": "Vizblox"
+    },
+    {
+      "name": "unused roblox faces",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1593417",
+      "by": "poopwarrior99"
+    },
+    {
+      "name": "Golden Age Roblox",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1586088",
+      "by": "Vizblox"
+    },
+    {
+      "name": "Default Face Sun and Moon",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1576866",
+      "by": "Lurkt"
+    },
+    {
+      "name": "Epic Face Over Default Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1576276",
+      "by": "Landoto"
+    },
+    {
+      "name": "Hacked Face Over Default Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1575969",
+      "by": "Landoto"
+    },
+    {
+      "name": "2006 Roblox Default Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1575959",
+      "by": "Landoto"
+    },
+    {
+      "name": "New Super Mario Bros Wii Sound Effects in Roblox",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/1575080",
+      "by": "TopTextBottomText"
+    },
+    {
+      "name": "Verblox 2012 - 2017 [ROLDBLOX EDITION]",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1564115",
+      "by": "oJauI755"
+    },
+    {
+      "name": "ROLDBLOX - 2016 [UNOFFICIAL UPDATE]",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1564007",
+      "by": "oJauI755"
+    },
+    {
+      "name": "Roblox 2022-2023 (BROKEN)",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1562570",
+      "by": "onecoolhotdog"
+    },
+    {
+      "name": "Default Guy's Remixed Smile",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1552591",
+      "by": "(: Default Guy :)"
+    },
+    {
+      "name": "2006 studs for bloxstrap. (fixed)",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1552190",
+      "by": "GregQuisha"
+    },
+    {
+      "name": "Millenium2001's Old Studs Collection!",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1545885",
+      "by": "Ghost3001042"
+    },
+    {
+      "name": "Canto 7 Moon",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1537624",
+      "by": "JiaoVA"
+    },
+    {
+      "name": "Redone Classic Faces",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1537297",
+      "by": "BullettBanana"
+    },
+    {
+      "name": "Default Face Recreation",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1537169",
+      "by": "randomguy (real)"
+    },
+    {
+      "name": "Verblox 2012 - 2017 [Rovamped Addons Edition]",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1532249",
+      "by": "oJauI755"
+    },
+    {
+      "name": "RōVAMPED Addons",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1523136",
+      "by": "oJauI755"
+    },
+    {
+      "name": "Soggy Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1513128",
+      "by": "kudogoz"
+    },
+    {
+      "name": "Soggy Sun And Moon",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1513102",
+      "by": "kudogoz"
+    },
+    {
+      "name": "Stylized Default Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1512690",
+      "by": "randomguy (real)"
+    },
+    {
+      "name": "Realistic Texture Water",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1489841",
+      "by": "gordonjordan1998"
+    },
+    {
+      "name": "Crazy Idol Requiem Moon (YBA)",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1488975",
+      "by": "Yukio2296"
+    },
+    {
+      "name": "Offiz/YouAreAnIdiot Sun and Moon",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1488164",
+      "by": "_omukade"
+    },
+    {
+      "name": "January - March 2017 Studs",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1479174",
+      "by": "TheVeryLitMan26"
+    },
+    {
+      "name": "Comic Sans MS over Cartoon font",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1477170",
+      "by": "SphericalCube"
+    },
+    {
+      "name": "Shin Go Font (Aka The Wii Series Font)",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1475123",
+      "by": "TheVeryLitMan26"
+    },
+    {
+      "name": "Vampire Epic-Face Moon",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1467115",
+      "by": "tokyblox"
+    },
+    {
+      "name": "Epic-Face Sun",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1467102",
+      "by": "tokyblox"
+    },
+    {
+      "name": "Quake 2 Sounds",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/1446328",
+      "by": "itz_edu4rdo23"
+    },
+    {
+      "name": "CaseOh Skybox",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1429062",
+      "by": "dxzhy"
+    },
+    {
+      "name": "Durian Moon",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1415254",
+      "by": "ExpirmentalCube"
+    },
+    {
+      "name": "Winther's silly face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1414423",
+      "by": "Winther_88"
+    },
+    {
+      "name": "Xbox music in main menu",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/1124949",
+      "by": "SpriteGamerHD"
+    },
+    {
+      "name": "WegaBlox [Bloxstrap]",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1392195",
+      "by": "Gamer Cool"
+    },
+    {
+      "name": "Chill Guy Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1384948",
+      "by": "BeansAHH"
+    },
+    {
+      "name": "Redrawn default face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1366823",
+      "by": "edgardeivis"
+    },
+    {
+      "name": "Minecraft Font over Roblox",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1361255",
+      "by": "Chicken Nugget(ie)"
+    },
+    {
+      "name": "scaleblox: REBORN",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1361720",
+      "by": "KingMirai"
+    },
+    {
+      "name": "Checkerboard pattern studs",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1359939",
+      "by": "Madz6"
+    },
+    {
+      "name": "Stud Remover",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1356845",
+      "by": "dynai"
+    },
+    {
+      "name": "Terraria Sun and Moon Replacement",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1356537",
+      "by": "Nirvloyd"
+    },
+    {
+      "name": "Skybox Collection (50+)",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1355249",
+      "by": "Nirvloyd"
+    },
+    {
+      "name": "Majora's Mask 3D's moon over Roblox's moon",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1351243",
+      "by": "Overr156"
+    },
+    {
+      "name": "TF2 Skyboxes",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1342333",
+      "by": "dynai"
+    },
+    {
+      "name": "Wacky Studs",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1300335",
+      "by": "AduriteFur"
+    },
+    {
+      "name": "Hypnotizing spinny water texture",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1318759",
+      "by": "NoobSlayerUserName"
+    },
+    {
+      "name": "Goofy ahh Sounds",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/1318471",
+      "by": "TobyFoster"
+    },
+    {
+      "name": "funni lookin face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1305247",
+      "by": "brick_gab64"
+    },
+    {
+      "name": "Neptune over Moon",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1290368",
+      "by": "BlitzZ-283"
+    },
+    {
+      "name": "Funny looking textures",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1288559",
+      "by": "brick_gab64"
+    },
+    {
+      "name": "Bring Back Arial and Gotham Fonts",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1203359",
+      "by": "kalmax0328"
+    },
+    {
+      "name": "AI Dr. Mario Meme over Roblox Default Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1279628",
+      "by": "Uniferyes"
+    },
+    {
+      "name": "No Water Textures",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1279599",
+      "by": "MistressDooM"
+    },
+    {
+      "name": "DTFBI Moon",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1370684",
+      "by": "DTFBI"
+    },
+    {
+      "name": "deltarune sound effects",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/1261878",
+      "by": "D4nT31212i312"
+    },
+    {
+      "name": "Legacy-Inspired Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1239713",
+      "by": "SammyGoesHowdy"
+    },
+    {
+      "name": "2009-2013 Stud Texture",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1229179",
+      "by": "SammyGoesHowdy"
+    },
+    {
+      "name": "Sonic SFX (sound effects)",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/1225272",
+      "by": "D4nT31212i312"
+    },
+    {
+      "name": "Pink Skybox",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1211960",
+      "by": "Ghost3445628"
+    },
+    {
+      "name": "Texture pack fixer",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1209819",
+      "by": "h78"
+    },
+    {
+      "name": "Old Circle Studs",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1209813",
+      "by": "h78"
+    },
+    {
+      "name": "Roblox but LITERALLY EVERYTHING IS WOOD",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1209807",
+      "by": "h78"
+    },
+    {
+      "name": "The 2011-2013 Texture Pack",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1209803",
+      "by": "h78"
+    },
+    {
+      "name": "2019/2020 roblox texture pack (BETA)",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1205868",
+      "by": "large fries"
+    },
+    {
+      "name": "PhantomMuffin Font (FnF)",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1205667",
+      "by": "epicc.exe"
+    },
+    {
+      "name": "Old Roblox Re-Imagined",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1228955",
+      "by": "Gate7"
+    },
+    {
+      "name": "Blox17 - Roblox 2017 Textures",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1200926",
+      "by": "cfgrdgandrt"
+    },
+    {
+      "name": "Sonic CD Font",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1200416",
+      "by": "The Green Sonic 3.1"
+    },
+    {
+      "name": "epicc's custom font (Qbrt)",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1192377",
+      "by": "epicc.exe"
+    },
+    {
+      "name": "MOD ROBLOX FONT Krabby Patty SpongeBob SquarePants",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1184041",
+      "by": "iamdeadforver"
+    },
+    {
+      "name": "Roblox Font Chela-One!",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1175136",
+      "by": "iamdeadforver"
+    },
+    {
+      "name": "Roblox Font Eordeoghlakat!",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1171326",
+      "by": "iamdeadforver"
+    },
+    {
+      "name": "mouth man face V2 better",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1171211",
+      "by": "Crow.Rbxl"
+    },
+    {
+      "name": "Roblox Font Lilita-One!",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1170718",
+      "by": "iamdeadforver"
+    },
+    {
+      "name": "Custom Roblox EmojiFonts",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1163328",
+      "by": "niksavc"
+    },
+    {
+      "name": "Roblox 2013 textures",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1161554",
+      "by": "CrazCrypto"
+    },
+    {
+      "name": "ROLDBLOX - 2006/2007 (Up for Archival Purposes)",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1160215",
+      "by": "NotRoblox"
+    },
+    {
+      "name": "Bibata Modern",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1160687",
+      "by": "image.bmp"
+    },
+    {
+      "name": "Realistic Sky",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1152144",
+      "by": "Volkswagen Beetle"
+    },
+    {
+      "name": "rip chan texture pack (FIRST VERSION)",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1140419",
+      "by": "Ghost3205337"
+    },
+    {
+      "name": "mario sound and texture mod",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1123078",
+      "by": "FunkyBeebo"
+    },
+    {
+      "name": "smileys over sun and moon",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1129856",
+      "by": "officalfinally"
+    },
+    {
+      "name": "8-Bit Character SFX",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/1115680",
+      "by": "epicc.exe"
+    },
+    {
+      "name": "Honey's HD Nostalgia Studs",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1482323",
+      "by": "Honeybell"
+    },
+    {
+      "name": "RetroBlox Resource Pack",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1119085",
+      "by": "Pieplup"
+    },
+    {
+      "name": "Half life 2 sounds in roblox",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/1118576",
+      "by": "itz_edu4rdo23"
+    },
+    {
+      "name": "Roblox 2016",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1102288",
+      "by": "KingMirai"
+    },
+    {
+      "name": "Old roblox textures",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1084890",
+      "by": "nexusbell"
+    },
+    {
+      "name": "Peppa Pig Font",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1066492",
+      "by": "Peppa Pig!"
+    },
+    {
+      "name": "2017/2018 texture pack",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1064692",
+      "by": "Aw3s0me"
+    },
+    {
+      "name": "Otomanopee One In Roblox Fonts",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1115377",
+      "by": "iamdeadforver"
+    },
+    {
+      "name": "Splatoon Font",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1053930",
+      "by": "Ice_Pop2313"
+    },
+    {
+      "name": "Flushed Emoji Moon",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1051563",
+      "by": "Hexahedron"
+    },
+    {
+      "name": "Screwed Face over Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1048019",
+      "by": "KingofRascals"
+    },
+    {
+      "name": "Pre-Metaverse Styled Texture Pack (Android)",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1044493",
+      "by": "ShoopsLBP"
+    },
+    {
+      "name": "Roblox Fonts angry birds",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1040310",
+      "by": "iamdeadforver"
+    },
+    {
+      "name": "Worst texturepack i ever made",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1038783",
+      "by": "Volkswagen Beetle"
+    },
+    {
+      "name": "Roblox's \"NewAvatarBackground\" Texture pack",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1033748",
+      "by": "Cozyrazu"
+    },
+    {
+      "name": "Goofy Emojis Mod",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/1033468",
+      "by": "TopTextBottomText"
+    },
+    {
+      "name": "Pre-Metaverse Styled Texture Pack",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1032654",
+      "by": "Ghost2055523"
+    },
+    {
+      "name": "Realistic Ahh Man Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1009692",
+      "by": "RomikBobikHomik"
+    },
+    {
+      "name": "Badly made Among us Font Over Roblox Font",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/1004713",
+      "by": "Chicken Nugget(ie)"
+    },
+    {
+      "name": "Nell's face pack!!!!!!!!",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/993014",
+      "by": "Madz6"
+    },
+    {
+      "name": "nell's ms paint studs mod",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/992512",
+      "by": "Madz6"
+    },
+    {
+      "name": "Gelatin's Screaming Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/990631",
+      "by": "Madz6"
+    },
+    {
+      "name": "tried moon",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/986348",
+      "by": "Madz6"
+    },
+    {
+      "name": "happy sun",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/986308",
+      "by": "Madz6"
+    },
+    {
+      "name": "pizza tower font",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/979686",
+      "by": "SansDTM"
+    },
+    {
+      "name": "pizza tower font",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/979686",
+      "by": "SansDTM"
+    },
+    {
+      "name": "geo's 2013 ROBLOX Sounds Restored",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/971250",
+      "by": "16thGenesis"
+    },
+    {
+      "name": "Realistic's Sounds",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/969926",
+      "by": "sasha_chelik3"
+    },
+    {
+      "name": "[V0.2] Mollomm1's Texture Pack",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/964454",
+      "by": "Mollomm1"
+    },
+    {
+      "name": "Roblox old cursor and oof sound",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/932287",
+      "by": "yessss_cedric"
+    },
+    {
+      "name": "peter grifin face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/926433",
+      "by": "gate con modales"
+    },
+    {
+      "name": "anime face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/925946",
+      "by": "gate con modales"
+    },
+    {
+      "name": "MARIO 64 FACE",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/925042",
+      "by": "gate con modales"
+    },
+    {
+      "name": "Cross Sans Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/922693",
+      "by": "Sonic The Good Gamer"
+    },
+    {
+      "name": "Classic Sonic Face over \"Default Faces\"",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/922653",
+      "by": "Sonic The Good Gamer"
+    },
+    {
+      "name": "baldi mod roblox",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/919400",
+      "by": "gamingtime1"
+    },
+    {
+      "name": "smiley face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/889504",
+      "by": "midnightthehedgehog"
+    },
+    {
+      "name": "Arial Font Total Conversion",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/884298",
+      "by": "Vaporwave"
+    },
+    {
+      "name": "2011M Studs Texture Replacement",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/877708",
+      "by": "a.nice_guy"
+    },
+    {
+      "name": "Cursed roblox anime face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/875726",
+      "by": "Petra"
+    },
+    {
+      "name": "Egypt Face 2009 (cancelled face)",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/875712",
+      "by": "Petra"
+    },
+    {
+      "name": "SFOTH (Sword fight on the heights) sky!",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/869562",
+      "by": "Sid1069"
+    },
+    {
+      "name": "totally real dynamic head",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/867821",
+      "by": "137"
+    },
+    {
+      "name": "Deltarune/Undertale font",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/867429",
+      "by": "cannon9009"
+    },
+    {
+      "name": "c: face 2D",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/867139",
+      "by": "tailsbest"
+    },
+    {
+      "name": "mario 64 font",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/858707",
+      "by": "SansDTM"
+    },
+    {
+      "name": "Simplistic Textures V1",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/851233",
+      "by": "DarkFire7"
+    },
+    {
+      "name": "fnf font",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/843535",
+      "by": "SansDTM"
+    },
+    {
+      "name": "SNES Logo Font",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/841718",
+      "by": "swooshified"
+    },
+    {
+      "name": "mario font",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/841369",
+      "by": "SansDTM"
+    },
+    {
+      "name": "Roblox Oof Sound restored",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/838621",
+      "by": "sp1oo"
+    },
+    {
+      "name": "Upsidedown classic Roblox faces",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/838224",
+      "by": "h78"
+    },
+    {
+      "name": "Big head meme face as default face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/733336",
+      "by": "h78"
+    },
+    {
+      "name": "The Old 2006 and 2008 Roblox default faces",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/614669",
+      "by": "h78"
+    },
+    {
+      "name": "undertale font",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/832339",
+      "by": "SansDTM"
+    },
+    {
+      "name": "two face's",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/831868",
+      "by": "gamingtime1"
+    },
+    {
+      "name": "Better Font",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/803548",
+      "by": "SpriteGamerHD"
+    },
+    {
+      "name": "Windows XP Gui Test: Original Fonts",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/794733",
+      "by": "Tamasina"
+    },
+    {
+      "name": "Custom Roblox Sprites Pack",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/779167",
+      "by": "Puricode"
+    },
+    {
+      "name": "Angry Bambi Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/778077",
+      "by": "HappiestModder"
+    },
+    {
+      "name": "Better moon img",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/775279",
+      "by": "Xen90"
+    },
+    {
+      "name": "gl!tcH FaCe",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/756902",
+      "by": "Ghost1894486"
+    },
+    {
+      "name": "amoong us face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/754046",
+      "by": "Ghost1894486"
+    },
+    {
+      "name": "Playstation Chong SFX Over OOF Sound",
+      "type": "sound",
+      "url": "https://gamebanana.com/dl/745207",
+      "by": "YourAverageLMMSUser"
+    },
+    {
+      "name": "Roblox's Broken sky skybox for default sky",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/724094",
+      "by": "Mediumkey"
+    },
+    {
+      "name": "Roblox 2013-2017 studs",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/721706",
+      "by": "Snaorfol"
+    },
+    {
+      "name": "Clown face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/720326",
+      "by": "Notreallyagoodmodder18"
+    },
+    {
+      "name": "Squid Game Font Over The Arial Stuff",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/708926",
+      "by": "YourAverageLMMSUser"
+    },
+    {
+      "name": "Ron Default Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/700896",
+      "by": "Falmes02"
+    },
+    {
+      "name": "roblox studio 2014 textures for your game",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/662453",
+      "by": "JacobOwned"
+    },
+    {
+      "name": "Sad Face Over Default Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/697713",
+      "by": "Aaronify"
+    },
+    {
+      "name": "Handsome Moon!",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/694145",
+      "by": "PipoGamer"
+    },
+    {
+      "name": "Roblox smile just in case",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/672693",
+      "by": "Theovennce"
+    },
+    {
+      "name": "ROBLOX Classic Texture Pack v0.3.8",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/667373",
+      "by": "Tamasina"
+    },
+    {
+      "name": "Roblox gradient textures (refresed textures)",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/623487",
+      "by": "LuisDROfficial"
+    },
+    {
+      "name": "Old Roblox cursor textures",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/605586",
+      "by": "BeingBloxy"
+    },
+    {
+      "name": "Minecraft textures for roblox",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/602550",
+      "by": "CJTheHedgehog6"
+    },
+    {
+      "name": "dark textures",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/590445",
+      "by": "W_ardex"
+    },
+    {
+      "name": "Gaslight font for roblox",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/588491",
+      "by": "justFlare"
+    },
+    {
+      "name": "Roblox Face Pack",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/585933",
+      "by": "octoisalive"
+    },
+    {
+      "name": "\"Tired Face\"",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/578510",
+      "by": "Mediumkey"
+    },
+    {
+      "name": "Roblox 2012 textures for 2021 [UPDATE 07,04,2021]",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/547660",
+      "by": "Reisu_Erx"
+    },
+    {
+      "name": "MS-DOS Fonts",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/443478",
+      "by": "arceus413"
+    },
+    {
+      "name": "Buddy Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/439875",
+      "by": "B0ki"
+    },
+    {
+      "name": "1930S cartoon Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/438358",
+      "by": "MrScottyPieey"
+    },
+    {
+      "name": "Bad Animation Goku Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/414732",
+      "by": "ChipopDoesModding2017"
+    },
+    {
+      "name": "Brock Lensar Moon",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/394367",
+      "by": "ChipopDoesModding2017"
+    },
+    {
+      "name": "The Custom Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/364711",
+      "by": "TeemoTokyo"
+    },
+    {
+      "name": "Jupiter",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/364642",
+      "by": "Redhedbacon"
+    },
+    {
+      "name": "Kirby Moon",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/202535",
+      "by": "ArtOfLemons"
+    },
+    {
+      "name": "Epic Face Moon",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/207565",
+      "by": "iInfinitybomb"
+    },
+    {
+      "name": "Bombo's Survival Knife",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/37302",
+      "by": "cabbitary"
+    },
+    {
+      "name": "Cleaned Default Face",
+      "type": "font",
+      "url": "https://gamebanana.com/dl/214208",
+      "by": "Ghost1392180"
     }
   ]
 }
